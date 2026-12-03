@@ -17,16 +17,6 @@ A full-stack blogging platform with a public site and an author dashboard.
 ## Tech stack
 Frontend: HTML, CSS, JavaScript. Backend: Node.js REST API. Database: SQLite. No packages to install.
 
-## Run it
-Requires Node.js 22.13 or newer.
-
-    npm run seed     # optional: sample blogs are also added on first start (demo password is printed once)
-    npm start        # open http://localhost:3000
-    npm test
-
-## AI writing (optional)
-Copy `.env.example` to `.env`, set `AI_API_KEY` to an Anthropic API key, then run
-`node --env-file=.env server/index.js`. Never upload `.env` to GitHub.
 
 ## API
 | Method | Route | Access |
@@ -50,13 +40,7 @@ The database and uploaded images are stored in `data/`.
 ## Deploy on Render
 Create a Web Service from the GitHub repository.
 
-| Setting | Value |
-|---|---|
-| Language | Node |
-| Build command | `npm install` |
-| Start command | `npm start` |
-| Environment | `SEED_DEMO=true`, `DEMO_PASSWORD=<your own password>` |
 
-On the free plan, local files are erased when the service restarts, redeploys or sleeps. Sample blogs are
-recreated, but new accounts, blogs, comments and uploads are lost. To keep them, use a paid service with a
-persistent disk mounted at `/var/data` and set `DB_FILE=/var/data/blogspace.db`.
+BLOG PLATFORM WITH COMMENTS
+
+🌐Live demo: https://blog-platform-l7pa.onrender.com
