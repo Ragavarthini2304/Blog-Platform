@@ -1,0 +1,13 @@
+{
+  "name": "blog-platform",
+  "version": "1.0.0",
+  "description": "Blog platform with authentication, posts and comments",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test tests/api.test.js"
+  }
+}
